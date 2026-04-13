@@ -1,0 +1,252 @@
+
+=== Correctness Check (nv=10) ===
+Round  1: MATCH
+  CPU: P(0)=6c4c3ba453c83b94_08e9ccd6c58f1d36_2811f0fd2bf078ad_e886cee62a173bdd P(1)=6479421d6685291e_96a9ee88611a1ac5_e88f7cac3463cfd4_1de2d032f3838f9f
+       P(2)=2c4f8bce92756d04_b6f4bc10cf68e0d5_dec369bf4996cb0b_0679a26f45363d16 P(3)=10b9054ad9b5675c_68ea544b67ddd6dc_20ee56db6f8eeac4_8b78262c56f2e68c
+  GPU: P(0)=6c4c3ba453c83b94_08e9ccd6c58f1d36_2811f0fd2bf078ad_e886cee62a173bdd P(1)=6479421d6685291e_96a9ee88611a1ac5_e88f7cac3463cfd4_1de2d032f3838f9f
+       P(2)=2c4f8bce92756d04_b6f4bc10cf68e0d5_dec369bf4996cb0b_0679a26f45363d16 P(3)=10b9054ad9b5675c_68ea544b67ddd6dc_20ee56db6f8eeac4_8b78262c56f2e68c
+Round  2: MATCH
+  CPU: P(0)=722c3abec3abe5b8_105774f6336f11f3_b9eac093b9c57b62_d449fa543eb00439 P(1)=270d8ec661a349d3_80fac8e49e36f1f9_845f05bd40cce7ec_8f3e91d727cdda81
+       P(2)=73d2f70cdf2d7e48_7803a3b4c8a20edf_6f1e60f81b942900_88b510a83ffeb303 P(3)=335cac41aede11cf_0cd764fd680d9e02_9c6b135e4b6c72e2_311a80bfae5be75e
+  GPU: P(0)=722c3abec3abe5b8_105774f6336f11f3_b9eac093b9c57b62_d449fa543eb00439 P(1)=270d8ec661a349d3_80fac8e49e36f1f9_845f05bd40cce7ec_8f3e91d727cdda81
+       P(2)=73d2f70cdf2d7e48_7803a3b4c8a20edf_6f1e60f81b942900_88b510a83ffeb303 P(3)=335cac41aede11cf_0cd764fd680d9e02_9c6b135e4b6c72e2_311a80bfae5be75e
+Round  3: MATCH
+  CPU: P(0)=1061a421cb62b91d_1b6d623c20f1cfcc_404078a7fe91a304_c2affca99fa1724e P(1)=6f856d691340ae46_9a2353dfb195d5f3_80393c7ee5e2e895_489b26525a76f17e
+       P(2)=6f1d9fb9ad43671c_7122702bd1d90c3a_fc0df7b106e71974_71159960378ef16c P(3)=72deab2445ec1275_a0ce8f7f6557bfda_1728cf7bfa51be81_6bf768080539f270
+  GPU: P(0)=1061a421cb62b91d_1b6d623c20f1cfcc_404078a7fe91a304_c2affca99fa1724e P(1)=6f856d691340ae46_9a2353dfb195d5f3_80393c7ee5e2e895_489b26525a76f17e
+       P(2)=6f1d9fb9ad43671c_7122702bd1d90c3a_fc0df7b106e71974_71159960378ef16c P(3)=72deab2445ec1275_a0ce8f7f6557bfda_1728cf7bfa51be81_6bf768080539f270
+Round  4: MATCH
+  CPU: P(0)=3b71925e99a2978f_debaa0aee1897181_003e7c61a6e3ae84_ec9828481763028b P(1)=5ec000c37697a3e0_3c2d1403dea0ed4c_70418bebb69abb7c_887a85486961813b
+       P(2)=0d9dfae47b3b0a48_94a791dfa980f95e_4cf4aad8e9570a4c_6aa02c1bf06efbce P(3)=670aae2bae56ec74_7d466b62fde5bf4a_2d942b72cddc6809_fffac01724a14633
+  GPU: P(0)=3b71925e99a2978f_debaa0aee1897181_003e7c61a6e3ae84_ec9828481763028b P(1)=5ec000c37697a3e0_3c2d1403dea0ed4c_70418bebb69abb7c_887a85486961813b
+       P(2)=0d9dfae47b3b0a48_94a791dfa980f95e_4cf4aad8e9570a4c_6aa02c1bf06efbce P(3)=670aae2bae56ec74_7d466b62fde5bf4a_2d942b72cddc6809_fffac01724a14633
+Round  5: MATCH
+  CPU: P(0)=17d758926691197e_138f217a1ae75ab0_9788bf98b20f5a6a_c4f0d9ca109c6aac P(1)=0e7963e039e26625_61eef18aba487d93_25a3f65a8b3a1ff6_aab0a61efc87e78f
+       P(2)=233eecb253c4bb80_5f7957e8babe78f8_3f1f139867a6cef3_4329941f5bd463b4 P(3)=1f651b1fdda65ee6_0f56283dc6113191_3cd1c7976b6600bb_e86bc44b115f758e
+  GPU: P(0)=17d758926691197e_138f217a1ae75ab0_9788bf98b20f5a6a_c4f0d9ca109c6aac P(1)=0e7963e039e26625_61eef18aba487d93_25a3f65a8b3a1ff6_aab0a61efc87e78f
+       P(2)=233eecb253c4bb80_5f7957e8babe78f8_3f1f139867a6cef3_4329941f5bd463b4 P(3)=1f651b1fdda65ee6_0f56283dc6113191_3cd1c7976b6600bb_e86bc44b115f758e
+Round  6: MATCH
+  CPU: P(0)=55a2b0ffbb346562_31254d4e68ed0309_7bd1e8962c977d33_03eae6b417c31a4c P(1)=51ee94dc6cb3af9b_043ed9cd42eeb29e_d43c8c3dcad75593_ef35a4eeae3aa822
+       P(2)=6d4bd14b53000c15_c749cdb5a0bbcf90_6d27d088dd939b0a_74e67046b46c5750 P(3)=095751f82a4cd8bd_f8b24f7e2d45a363_38241fc4df5bf335_d57a0187d497ed1d
+  GPU: P(0)=55a2b0ffbb346562_31254d4e68ed0309_7bd1e8962c977d33_03eae6b417c31a4c P(1)=51ee94dc6cb3af9b_043ed9cd42eeb29e_d43c8c3dcad75593_ef35a4eeae3aa822
+       P(2)=6d4bd14b53000c15_c749cdb5a0bbcf90_6d27d088dd939b0a_74e67046b46c5750 P(3)=095751f82a4cd8bd_f8b24f7e2d45a363_38241fc4df5bf335_d57a0187d497ed1d
+Round  7: MATCH
+  CPU: P(0)=2af869afb8ca69af_843f195b3992043c_f683ef73b9765d8e_acf6a42cf3f038ec P(1)=6064907e98003c29_28234a216b2d3010_1659634875e98cfe_227029a706ef311f
+       P(2)=2bb445a18cfaa232_1c5ed5b22c1ade7e_3e51b130d3e4733b_9fd0d0b681dd16e7 P(3)=3ad3e8b20f9bb6eb_f35a87e8bccc798e_d4e3d9c0c194cd91_b188d09fd2d19b2c
+  GPU: P(0)=2af869afb8ca69af_843f195b3992043c_f683ef73b9765d8e_acf6a42cf3f038ec P(1)=6064907e98003c29_28234a216b2d3010_1659634875e98cfe_227029a706ef311f
+       P(2)=2bb445a18cfaa232_1c5ed5b22c1ade7e_3e51b130d3e4733b_9fd0d0b681dd16e7 P(3)=3ad3e8b20f9bb6eb_f35a87e8bccc798e_d4e3d9c0c194cd91_b188d09fd2d19b2c
+Round  8: MATCH
+  CPU: P(0)=6e5391541c53aef8_c5916d338ff62f79_c4d701cdcb23382d_1601330258927268 P(1)=2b010045db4e87b0_0a5a1cb9507d1f41_d2620f3ed56c76a5_e1bf4d5e48f84a8c
+       P(2)=39362c42401c1b50_119345c2c2092a99_780727c0b5543b2d_429552f20ee93dde P(3)=6a99ea3c21ba9bba_b06d16930c1bbfec_ab3f965f44a346c1_61eade2b993644bd
+  GPU: P(0)=6e5391541c53aef8_c5916d338ff62f79_c4d701cdcb23382d_1601330258927268 P(1)=2b010045db4e87b0_0a5a1cb9507d1f41_d2620f3ed56c76a5_e1bf4d5e48f84a8c
+       P(2)=39362c42401c1b50_119345c2c2092a99_780727c0b5543b2d_429552f20ee93dde P(3)=6a99ea3c21ba9bba_b06d16930c1bbfec_ab3f965f44a346c1_61eade2b993644bd
+Round  9: MATCH
+  CPU: P(0)=668bafdad1655639_e786dbacde7a05e8_86d5e6933dfbbb6e_33be4f0dffdaf9fd P(1)=0cbdde3326c2030f_4b81047bd1479326_039df0d9702c13a5_7b04637f7d42832d
+       P(2)=735934ad00a5bfc4_d73d2891ff6183a8_33c308174638bab3_df2646703dc4e60f P(3)=0b6b3fb5db142e8d_f7531f8b2429947e_e4c7704fc5ec8658_f61502e877f605bc
+  GPU: P(0)=668bafdad1655639_e786dbacde7a05e8_86d5e6933dfbbb6e_33be4f0dffdaf9fd P(1)=0cbdde3326c2030f_4b81047bd1479326_039df0d9702c13a5_7b04637f7d42832d
+       P(2)=735934ad00a5bfc4_d73d2891ff6183a8_33c308174638bab3_df2646703dc4e60f P(3)=0b6b3fb5db142e8d_f7531f8b2429947e_e4c7704fc5ec8658_f61502e877f605bc
+Round 10: MATCH
+  CPU: P(0)=0957fdbabaf404de_b62c6b6b15f07a92_cc42fc7e21ea6f95_30bc0979ecda35a6 P(1)=384daacf1b12beb1_d9c56275adfecae4_af569db6467f6808_b4aeb2b1a9a8bfed
+       P(2)=40d47fbfa587b317_610f6ccc5481c794_22cdda6456ed1f59_438f7e3acdad3b32 P(3)=2b52527cb72cc2ed_377eceec7378dafa_3e779adb70f0e916_def4f1381acbfefa
+  GPU: P(0)=0957fdbabaf404de_b62c6b6b15f07a92_cc42fc7e21ea6f95_30bc0979ecda35a6 P(1)=384daacf1b12beb1_d9c56275adfecae4_af569db6467f6808_b4aeb2b1a9a8bfed
+       P(2)=40d47fbfa587b317_610f6ccc5481c794_22cdda6456ed1f59_438f7e3acdad3b32 P(3)=2b52527cb72cc2ed_377eceec7378dafa_3e779adb70f0e916_def4f1381acbfefa
+ALL CORRECT
+
+=== Benchmarks ===
+nv=10: upload= 0.024ms  fix_vars= 0.058ms(15.1%)  sum_gen= 0.247ms(64.1%)  D2H= 0.080ms  GPU_total= 0.385ms  CPU= 3.188ms  speedup=8.3x
+nv=14: upload= 0.195ms  fix_vars= 0.085ms(15.5%)  sum_gen= 0.348ms(63.5%)  D2H= 0.115ms  GPU_total= 0.549ms  CPU=49.972ms  speedup=91.1x
+nv=18: upload= 3.609ms  fix_vars= 0.250ms(24.4%)  sum_gen= 0.587ms(57.3%)  D2H= 0.188ms  GPU_total= 1.025ms  CPU=782.308ms  speedup=763.5x
+nv=20: upload=15.945ms  fix_vars= 1.209ms(44.5%)  sum_gen= 1.176ms(43.3%)  D2H= 0.330ms  GPU_total= 2.714ms  CPU=3186.721ms  speedup=1174.2x
+Collecting data...
+Generating '/tmp/nsys-report-a937.qdstrm'
+
+[1/8] [0%                          ] nsys_bench.nsys-rep
+[1/8] [0%                          ] nsys_bench.nsys-rep
+[1/8] [6%                          ] nsys_bench.nsys-rep
+[1/8] [11%                         ] nsys_bench.nsys-rep
+[1/8] [===========52%              ] nsys_bench.nsys-rep
+[1/8] [======================91%   ] nsys_bench.nsys-rep
+[1/8] [========================100%] nsys_bench.nsys-rep
+[1/8] [========================100%] nsys_bench.nsys-rep
+
+[2/8] [0%                          ] nsys_bench.sqlite
+[2/8] [1%                          ] nsys_bench.sqlite
+[2/8] [2%                          ] nsys_bench.sqlite
+[2/8] [3%                          ] nsys_bench.sqlite
+[2/8] [4%                          ] nsys_bench.sqlite
+[2/8] [5%                          ] nsys_bench.sqlite
+[2/8] [6%                          ] nsys_bench.sqlite
+[2/8] [7%                          ] nsys_bench.sqlite
+[2/8] [8%                          ] nsys_bench.sqlite
+[2/8] [9%                          ] nsys_bench.sqlite
+[2/8] [10%                         ] nsys_bench.sqlite
+[2/8] [11%                         ] nsys_bench.sqlite
+[2/8] [12%                         ] nsys_bench.sqlite
+[2/8] [13%                         ] nsys_bench.sqlite
+[2/8] [14%                         ] nsys_bench.sqlite
+[2/8] [=15%                        ] nsys_bench.sqlite
+[2/8] [=16%                        ] nsys_bench.sqlite
+[2/8] [=17%                        ] nsys_bench.sqlite
+[2/8] [==18%                       ] nsys_bench.sqlite
+[2/8] [==19%                       ] nsys_bench.sqlite
+[2/8] [==20%                       ] nsys_bench.sqlite
+[2/8] [==21%                       ] nsys_bench.sqlite
+[2/8] [===22%                      ] nsys_bench.sqlite
+[2/8] [===23%                      ] nsys_bench.sqlite
+[2/8] [===24%                      ] nsys_bench.sqlite
+[2/8] [====25%                     ] nsys_bench.sqlite
+[2/8] [====26%                     ] nsys_bench.sqlite
+[2/8] [====27%                     ] nsys_bench.sqlite
+[2/8] [====28%                     ] nsys_bench.sqlite
+[2/8] [=====29%                    ] nsys_bench.sqlite
+[2/8] [=====30%                    ] nsys_bench.sqlite
+[2/8] [=====31%                    ] nsys_bench.sqlite
+[2/8] [=====32%                    ] nsys_bench.sqlite
+[2/8] [======33%                   ] nsys_bench.sqlite
+[2/8] [======34%                   ] nsys_bench.sqlite
+[2/8] [======35%                   ] nsys_bench.sqlite
+[2/8] [=======36%                  ] nsys_bench.sqlite
+[2/8] [=======37%                  ] nsys_bench.sqlite
+[2/8] [=======38%                  ] nsys_bench.sqlite
+[2/8] [=======39%                  ] nsys_bench.sqlite
+[2/8] [========40%                 ] nsys_bench.sqlite
+[2/8] [========41%                 ] nsys_bench.sqlite
+[2/8] [========42%                 ] nsys_bench.sqlite
+[2/8] [=========43%                ] nsys_bench.sqlite
+[2/8] [=========44%                ] nsys_bench.sqlite
+[2/8] [=========45%                ] nsys_bench.sqlite
+[2/8] [=========46%                ] nsys_bench.sqlite
+[2/8] [==========47%               ] nsys_bench.sqlite
+[2/8] [==========48%               ] nsys_bench.sqlite
+[2/8] [==========49%               ] nsys_bench.sqlite
+[2/8] [===========50%              ] nsys_bench.sqlite
+[2/8] [===========51%              ] nsys_bench.sqlite
+[2/8] [===========52%              ] nsys_bench.sqlite
+[2/8] [===========53%              ] nsys_bench.sqlite
+[2/8] [============54%             ] nsys_bench.sqlite
+[2/8] [============55%             ] nsys_bench.sqlite
+[2/8] [============56%             ] nsys_bench.sqlite
+[2/8] [============57%             ] nsys_bench.sqlite
+[2/8] [=============58%            ] nsys_bench.sqlite
+[2/8] [=============59%            ] nsys_bench.sqlite
+[2/8] [=============60%            ] nsys_bench.sqlite
+[2/8] [==============61%           ] nsys_bench.sqlite
+[2/8] [==============62%           ] nsys_bench.sqlite
+[2/8] [==============63%           ] nsys_bench.sqlite
+[2/8] [==============64%           ] nsys_bench.sqlite
+[2/8] [===============65%          ] nsys_bench.sqlite
+[2/8] [===============66%          ] nsys_bench.sqlite
+[2/8] [===============67%          ] nsys_bench.sqlite
+[2/8] [================68%         ] nsys_bench.sqlite
+[2/8] [================69%         ] nsys_bench.sqlite
+[2/8] [================70%         ] nsys_bench.sqlite
+[2/8] [================71%         ] nsys_bench.sqlite
+[2/8] [=================72%        ] nsys_bench.sqlite
+[2/8] [=================73%        ] nsys_bench.sqlite
+[2/8] [=================74%        ] nsys_bench.sqlite
+[2/8] [==================75%       ] nsys_bench.sqlite
+[2/8] [==================76%       ] nsys_bench.sqlite
+[2/8] [==================77%       ] nsys_bench.sqlite
+[2/8] [==================78%       ] nsys_bench.sqlite
+[2/8] [===================79%      ] nsys_bench.sqlite
+[2/8] [===================80%      ] nsys_bench.sqlite
+[2/8] [===================81%      ] nsys_bench.sqlite
+[2/8] [===================82%      ] nsys_bench.sqlite
+[2/8] [====================83%     ] nsys_bench.sqlite
+[2/8] [====================84%     ] nsys_bench.sqlite
+[2/8] [====================85%     ] nsys_bench.sqlite
+[2/8] [=====================86%    ] nsys_bench.sqlite
+[2/8] [=====================87%    ] nsys_bench.sqlite
+[2/8] [=====================88%    ] nsys_bench.sqlite
+[2/8] [=====================89%    ] nsys_bench.sqlite
+[2/8] [======================90%   ] nsys_bench.sqlite
+[2/8] [======================91%   ] nsys_bench.sqlite
+[2/8] [======================92%   ] nsys_bench.sqlite
+[2/8] [=======================93%  ] nsys_bench.sqlite
+[2/8] [=======================94%  ] nsys_bench.sqlite
+[2/8] [=======================95%  ] nsys_bench.sqlite
+[2/8] [=======================96%  ] nsys_bench.sqlite
+[2/8] [========================97% ] nsys_bench.sqlite
+[2/8] [========================98% ] nsys_bench.sqlite
+[2/8] [========================99% ] nsys_bench.sqlite
+[2/8] [========================100%] nsys_bench.sqlite
+[2/8] [========================100%] nsys_bench.sqlite
+[3/8] Executing 'nvtx_sum' stats report
+[4/8] Executing 'osrt_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)     Min (ns)   Max (ns)    StdDev (ns)            Name         
+ --------  ---------------  ---------  ------------  -------------  --------  -----------  ------------  ----------------------
+     96.7    5,421,878,961         62  87,449,660.7  100,107,401.0   187,707  215,324,575  37,465,498.0  poll                  
+      2.6      148,262,719        963     153,959.2        9,583.0     1,006   22,119,897     910,388.8  ioctl                 
+      0.3       18,948,209         88     215,320.6        1,320.5     1,017   18,746,876   1,998,178.6  fopen                 
+      0.3       16,919,915          3   5,639,971.7        3,298.0     1,780   16,914,837   9,764,319.8  pipe2                 
+      0.0          826,989         27      30,629.2        2,758.0     1,617      551,688     104,983.8  mmap64                
+      0.0          169,712          9      18,856.9       17,062.0    16,081       27,909       3,889.2  sem_timedwait         
+      0.0          161,948         68       2,381.6        1,961.0     1,113        9,291       1,327.7  open64                
+      0.0           78,711         14       5,622.2        3,427.5     1,078       34,043       8,459.8  mmap                  
+      0.0           64,758          2      32,379.0       32,379.0    32,055       32,703         458.2  pthread_create        
+      0.0           49,991          1      49,991.0       49,991.0    49,991       49,991           0.0  pthread_cond_wait     
+      0.0           44,670         15       2,978.0        2,504.0     1,131        7,225       1,863.7  munmap                
+      0.0           43,810          4      10,952.5        3,642.0     3,387       33,139      14,792.8  fgets                 
+      0.0           19,257          5       3,851.4        3,858.0     1,492        6,012       1,611.0  open                  
+      0.0           18,067         10       1,806.7        1,587.5     1,407        2,476         404.4  write                 
+      0.0           14,920          2       7,460.0        7,460.0     4,866       10,054       3,668.5  fread                 
+      0.0           12,586          7       1,798.0        1,593.0     1,004        3,977       1,025.5  fclose                
+      0.0            9,589          2       4,794.5        4,794.5     3,154        6,435       2,320.0  socket                
+      0.0            7,353          1       7,353.0        7,353.0     7,353        7,353           0.0  connect               
+      0.0            4,173          2       2,086.5        2,086.5     1,386        2,787         990.7  pthread_cond_broadcast
+      0.0            3,828          2       1,914.0        1,914.0     1,695        2,133         309.7  read                  
+      0.0            3,727          3       1,242.3        1,210.0     1,187        1,330          76.8  fopen64               
+      0.0            2,297          1       2,297.0        2,297.0     2,297        2,297           0.0  fwrite                
+      0.0            1,686          1       1,686.0        1,686.0     1,686        1,686           0.0  bind                  
+      0.0            1,216          1       1,216.0        1,216.0     1,216        1,216           0.0  pthread_mutex_trylock 
+      0.0            1,082          1       1,082.0        1,082.0     1,082        1,082           0.0  fcntl                 
+
+[5/8] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)    Med (ns)  Min (ns)   Max (ns)    StdDev (ns)            Name         
+ --------  ---------------  ---------  -----------  --------  --------  -----------  ------------  ----------------------
+     55.0      128,180,915         30  4,272,697.2   5,669.0     1,586  126,923,351  23,165,113.2  cudaMalloc            
+     23.0       53,631,975      2,453     21,863.8   5,212.0     2,711      558,979      58,599.4  cudaEventSynchronize  
+     12.5       29,097,311        884     32,915.5   7,582.5     3,016   15,906,031     547,854.7  cudaMemcpy            
+      3.5        8,145,286         30    271,509.5   5,921.5     1,393    2,103,786     510,114.4  cudaFree              
+      2.7        6,376,799      4,906      1,299.8   1,224.0     1,023       10,929         341.3  cudaEventRecord       
+      1.7        3,922,946      1,579      2,484.4   2,209.0     2,023      223,149       5,600.2  cudaLaunchKernel      
+      0.7        1,593,489      4,906        324.8     314.0       265        6,776         151.9  cudaEventCreate       
+      0.5        1,223,890      4,906        249.5     243.0       215        1,978          38.1  cudaEventDestroy      
+      0.4          909,336      1,579        575.9     562.0       503       10,204         268.8  cudaDeviceSynchronize 
+      0.0              669          1        669.0     669.0       669          669           0.0  cuModuleGetLoadingMode
+
+[6/8] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                         Name                                       
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------
+     75.4       28,579,017        816  35,023.3  22,848.0    19,200   397,408     53,033.8  sum_gen_kernel(const fp *, int, int, const int *, const fp *, int, int, int, fp *)
+     24.6        9,333,054        763  12,232.0   2,560.0     1,823   371,008     49,538.5  fix_variables_kernel(const fp *, fp *, int, int, int, int, fp)                    
+
+[7/8] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count   Avg (ns)    Med (ns)  Min (ns)   Max (ns)   StdDev (ns)            Operation           
+ --------  ---------------  -----  -----------  --------  --------  ----------  -----------  ------------------------------
+     66.6       19,541,657     15  1,302,777.1     576.0       384  15,847,003  4,124,413.5  [CUDA memcpy Host-to-Device]  
+     28.7        8,411,486     53    158,707.3   2,688.0     1,055     556,000    228,490.8  [CUDA memcpy Device-to-Device]
+      4.7        1,375,186    816      1,685.3     896.0       831      21,536      2,903.3  [CUDA memcpy Device-to-Host]  
+
+[8/8] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)            Operation           
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------------------
+  3,315.204     53    62.551     3.146     0.197   201.327       82.347  [CUDA memcpy Device-to-Device]
+    255.198     15    17.013     0.000     0.000   201.327       52.600  [CUDA memcpy Host-to-Device]  
+     17.307    816     0.021     0.000     0.000     0.524        0.076  [CUDA memcpy Device-to-Host]  
+
+Generated:
+    /home/tkgong/sumcheck/sumcheck-cuda/mle/nsys_bench.nsys-rep
+    /home/tkgong/sumcheck/sumcheck-cuda/mle/nsys_bench.sqlite
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+SKIPPED: /home/tkgong/sumcheck/sumcheck-cuda/mle/nsys_bench.sqlite does not contain NV Tools Extension (NVTX) data.

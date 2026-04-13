@@ -1,0 +1,26 @@
+=== nv=10 ===
+avg_prove_ms=146.482
+prove_match=true
+--- API ---
+     98.7      143,520,764         24  5,980,031.8   2,185.0     1,363  143,467,553  29,284,719.4  cudaMalloc            
+      0.4          624,379        104      6,003.6   5,321.0     3,810       17,822       2,104.0  cudaDeviceSynchronize 
+      0.4          524,561        144      3,642.8   2,188.5     2,050       39,008       5,299.6  cudaLaunchKernel      
+      0.3          506,061         69      7,334.2   6,659.0     3,856       25,209       2,959.9  cudaMemcpy            
+      0.1          130,861         24      5,452.5   1,976.0     1,266       85,407      17,040.7  cudaFree              
+--- Kernels ---
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+     28.3          124,192         54   2,299.9   2,240.0     1,984     2,816        222.7  reduce_fp_sums(const fp *, unsigned long, fp *)                                                     
+     23.3          102,272         40   2,556.8   2,432.0     2,240     3,232        323.7  fix_round_kernel(const fp *, fp *, fp, unsigned long)                                               
+     21.4           94,048         20   4,702.4   4,336.0     4,000     6,592        917.8  round_eval_terms_kernel(const fp *, const fp *, unsigned long, fp *, fp *, fp *)                    
+     13.5           59,296         16   3,706.0   3,392.0     3,296     4,928        610.1  void cub::CUB_200500_890_NS::DeviceRadixSortOnesweepKernel<cub::CUB_200500_890_NS::DeviceRadixSortP…
+      3.5           15,168          2   7,584.0   7,584.0     7,520     7,648         90.5  void cub::CUB_200500_890_NS::DeviceReduceByKeyKernel<cub::CUB_200500_890_NS::detail::device_reduce_…
+      3.0           13,184          1  13,184.0  13,184.0    13,184    13,184          0.0  fix_g_kernel(const SparseEntry *, unsigned long, const fp *, int, unsigned long, SparseEntry *)     
+      2.9           12,640          1  12,640.0  12,640.0    12,640    12,640          0.0  build_f1gu_terms_kernel(const SparseEntry *, unsigned long, const fp *, int, unsigned long, unsigne…
+      1.3            5,920          2   2,960.0   2,960.0     2,944     2,976         22.6  void cub::CUB_200500_890_NS::DeviceRadixSortHistogramKernel<cub::CUB_200500_890_NS::DeviceRadixSort…
+      0.7            2,944          2   1,472.0   1,472.0     1,440     1,504         45.3  scatter_sparse_to_dense_kernel(const unsigned long *, const fp *, unsigned long, fp *)              
+      0.6            2,560          2   1,280.0   1,280.0     1,248     1,312         45.3  void cub::CUB_200500_890_NS::DeviceRadixSortExclusiveSumKernel<cub::CUB_200500_890_NS::DeviceRadixS…
+      0.6            2,464          1   2,464.0   2,464.0     2,464     2,464          0.0  build_hg_terms_kernel(const SparseEntry *, unsigned long, const fp *, int, unsigned long, unsigned …
+      0.5            2,016          1   2,016.0   2,016.0     2,016     2,016          0.0  scale_dense_kernel(fp *, const fp *, fp, unsigned long)                                             
+      0.4            1,856          2     928.0     928.0       928       928          0.0  void cub::CUB_200500_890_NS::DeviceCompactInitKernel<cub::CUB_200500_890_NS::ReduceByKeyScanTileSta…
+
+=== nv=12 ===

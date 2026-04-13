@@ -1,0 +1,5 @@
+======== Warning: This version of nvprof doesn't support the underlying device, GPU profiling skipped
+======== Warning: nvprof is not supported on devices with compute capability 8.0 and higher.
+                  Use NVIDIA Nsight Systems for GPU tracing and CPU sampling and NVIDIA Nsight Compute for GPU profiling.
+                  Refer https://developer.nvidia.com/tools-overview for more details.
+
